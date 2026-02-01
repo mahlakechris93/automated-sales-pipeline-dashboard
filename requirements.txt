@@ -1,0 +1,7 @@
+prefect-aws
+prefect
+boto3
+requests
+pandas
+numpy
+pytest
